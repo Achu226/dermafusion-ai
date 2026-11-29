@@ -1,0 +1,63 @@
+# ── Python ────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual environments ─────────────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── IDE / editor ─────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Environment & secrets ────────────────────────────────────────────────
+.env
+*.pem
+*.key
+
+# ── Database files ───────────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Uploaded patient images (never commit) ───────────────────────────────
+storage/uploads/
+storage/reports/
+
+# ── Model weights (too large for Git) ────────────────────────────────────
+models/*.pt
+models/*.pth
+models/*.bin
+models/*.onnx
+models/*.safetensors
+
+# ── Datasets (too large / may be licensed) ───────────────────────────────
+data/raw/
+data/processed/
+
+# ── OS junk ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ─────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Pytest / coverage ───────────────────────────────────────────────────
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# ── Jupyter ──────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
